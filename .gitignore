@@ -1,4 +1,5 @@
 share/.docker/cli-plugins/
 share/.docker/devenvironments/
 share/.docker/scan/
+share/.docker/trust/
 share/.docker/machine/
